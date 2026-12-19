@@ -11,11 +11,15 @@ You can search for them there.
 * PDF: [https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.pdf](https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.pdf)
 * HTML: [https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.html](https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.html)
 
+## How To Choose A Chart - A Statistically Informed Visual Guide With Stata Commands
+
+* PDF: [https://agrogan1.github.io/Stata/how-to-choose-a-chart-a-visual-guide-with-Stata/how-to-choose-a-chart-a-visual-guide-with-Stata.pdf](https://agrogan1.github.io/Stata/how-to-choose-a-chart-a-visual-guide-with-Stata/how-to-choose-a-chart-a-visual-guide-with-Stata.pdf)
+
 ## Stata Programs and Stata Graph Scheme
 
 In Stata, type `net from https://agrogan1.github.io/Stata` to install these programs.
 
-* `icc`: A program to calculate intraclass correlation coefficients after using xtmixed. (Superseded by `estat icc` after `mixed`.)
+* `icc`: A program to calculate intraclass correlation coefficients after using `xtmixed`. (Superseded by `estat icc` after `mixed`.)
 * `rtodi`: A program to calculate d from r (for use in meta-analysis)
 * `cohensdi`: A program to calculate Cohen's d (for use in meta-analysis)
 * `michigan`: A graph scheme with University of Michigan colors
