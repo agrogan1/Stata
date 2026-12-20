@@ -11,6 +11,10 @@ You can search for them there.
 * PDF: [https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.pdf](https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.pdf)
 * HTML: [https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.html](https://agrogan1.github.io/Stata/two-page-stata/TwoPageStata.html)
 
+## Very Short Introduction To Stata
+
+* PDF: [https://agrogan1.github.io/Stata/very-short-introduction-Stata/very-short-introduction-Stata.pdf](https://agrogan1.github.io/Stata/very-short-introduction-Stata/very-short-introduction-Stata.pdf)
+
 ## How To Choose A Chart - A Statistically Informed Visual Guide With Stata Commands
 
 * PDF: [https://agrogan1.github.io/Stata/how-to-choose-a-chart-a-visual-guide-with-Stata/how-to-choose-a-chart-a-visual-guide-with-Stata.pdf](https://agrogan1.github.io/Stata/how-to-choose-a-chart-a-visual-guide-with-Stata/how-to-choose-a-chart-a-visual-guide-with-Stata.pdf)
