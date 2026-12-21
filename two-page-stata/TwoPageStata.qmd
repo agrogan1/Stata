@@ -17,12 +17,13 @@ format:
     mermaid: 
       theme: default
     css: styles.css
-  typst:
+  pdf:
     number-sections: true
-    margin:
-      x: 0.5in
-      y: 0.5in
-    columns: 2
+    classoption: [twocolumn]
+    margin-left: 0.5in
+    margin-right: 0.5in
+    margin-top: 0.5in
+    margin-bottom: 0.5in
 ---
 
 # Introduction
